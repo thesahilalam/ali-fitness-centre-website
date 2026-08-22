@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0A0B0E"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#D4FF00" stroke-width="2" stroke-opacity="0.3"/>
+  <!-- Barbell Left Plates -->
+  <rect x="12" y="22" width="5" height="20" rx="2" fill="#D4FF00"/>
+  <rect x="19" y="17" width="5" height="30" rx="2" fill="#D4FF00"/>
+  <!-- Barbell Center Bar -->
+  <rect x="8" y="30" width="48" height="4" rx="2" fill="#FFFFFF"/>
+  <!-- Barbell Right Plates -->
+  <rect x="40" y="17" width="5" height="30" rx="2" fill="#D4FF00"/>
+  <rect x="47" y="22" width="5" height="20" rx="2" fill="#D4FF00"/>
+  <!-- Center Accent Geometry -->
+  <path d="M32 12L38 28H26L32 12Z" fill="#D4FF00"/>
+  <circle cx="32" cy="46" r="3.5" fill="#D4FF00"/>
+</svg>
